@@ -1,0 +1,5 @@
+heat dir "endf7R0_260" -gg -ke -sfrag -srd -dr LIBRARY_DIR -cg LibraryComponents -out resources.wxs -var var.ResourcePack
+
+candle packer.wxs resources.wxs -dResourcePack="endf7R0_260"
+
+light packer.wixobj resources.wixobj -ext WixUIExtension -out packer.msi
